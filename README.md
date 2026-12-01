@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <i>Cover Image-Aware Message Spreading + Invariance Alignment Learning</i>
+  <i>🎉 Accepted at AAAI 2027 🎉</i>
 </p>
 
 ---
