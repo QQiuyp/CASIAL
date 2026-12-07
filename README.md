@@ -244,7 +244,7 @@ photometric transforms. Accuracy values are reported as percentages (%).
 
 | Method | PSNR | JPEG | C&R | Shear | Rotate | Jigsaw | AVG |
 |--------|:----:|:----:|:---:|:-----:|:------:|:------:|:---:|
-| **CASIAL** | **40.82** | **96.70** | **99.22** | **99.52** | **99.48** | **100.00** | **99.48** |
+| **CASIAL** | **40.82** | **96.70** | **98.44** | **99.52** | **99.48** | **100.00** | **99.40** |
 
 ### 🔍 Key Observations
 
